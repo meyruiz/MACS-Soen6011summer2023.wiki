@@ -1,5 +1,4 @@
-### Meeting minutes - Sprint 1
-### 6 July, 2023 at 12pm via Zoom
+### Sprint 1 - 6 July, 2023 at 12pm via Zoom
 
 
 **Present:** \
