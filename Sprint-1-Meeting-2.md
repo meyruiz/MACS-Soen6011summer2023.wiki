@@ -1,9 +1,9 @@
-MACS
+# MACS
 
 Meeting minutes
 7 July, 2023 at 9:30 am via Zoom
 
-
+# 
 Present: 
 Ebubechukwu Alor
 Sharon Chatragadda
