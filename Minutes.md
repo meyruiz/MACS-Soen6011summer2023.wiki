@@ -1,4 +1,5 @@
-### Sprint 1 - 6 July, 2023 at 12pm via Zoom
+### MACS_Sprint1_Meeting1_6July2023
+Meeting held at 12pm via Zoom
 
 
 **Present:** \
