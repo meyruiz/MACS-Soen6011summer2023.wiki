@@ -131,7 +131,7 @@ Mengqi Liu\
 Mayra Sofia Ruiz Rodriguez\
 Haoyue Zhang\
 Lei Zhou\
-Mina Masoumi (TA)\ 
+Mina Masoumi (TA)
 
 **Meeting type**\
 Meeting with client (TA)
@@ -160,3 +160,34 @@ We discussed the format of our user stories. We need to work on 4 main user stor
 Next meeting will be held after the meeting with our TA.
 
 
+***
+
+
+### MACS_Sprint1_Meeting5_10July2023
+Meeting held at 3pm via Zoom
+ 
+**Present:** \
+Ebubechukwu Alor\
+Sharon Chatragadda\
+Mengqi Liu\
+Mayra Sofia Ruiz Rodriguez\
+Haoyue Zhang\
+Lei Zhou
+
+**Meeting type**\
+Discussion
+
+**Goal**\
+Ask questions regarding the project requirements and the GitHub document structure.
+
+**Agenda**
+Discuss deliverables for Sprint 1, assign tasks for each team member and discuss how to better organize our open issues.
+
+**Discussion**\
+Each team member got one open issue assigned in GitHub. We created a new page in the Wiki to track the work each team member has done in this sprint. For the open issues in Sprint 2, we are going to reorganize them once we create the 4 main stories and organize subtasks accordingly.
+
+**Next Steps**
+* Each team member will work on their assigned tasks.
+
+**Next Meeting**\
+TBD
