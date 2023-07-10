@@ -180,7 +180,7 @@ Discussion
 **Goal**\
 Ask questions regarding the project requirements and the GitHub document structure.
 
-**Agenda**
+**Agenda**\
 Discuss deliverables for Sprint 1, assign tasks for each team member and discuss how to better organize our open issues.
 
 **Discussion**\
