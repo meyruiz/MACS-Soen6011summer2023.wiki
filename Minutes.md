@@ -148,6 +148,7 @@ The client clarified that:
 2. The employer will be able to see how many students/candidates applied for that job.
 3. Admins can track all applications and all job offers. They can track job offers by employer and post a job for an employer.
 
+
 **Additions to the agenda**\
 We discussed the format of our user stories. We need to work on 4 main user stories. Our current documentation has a more detailed user story list.
 
