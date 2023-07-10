@@ -1,4 +1,3 @@
 # Sprint1
 Cynthia: 
-MReadme 
-Metting host(Third)
+DHost the third meeting(Third)
