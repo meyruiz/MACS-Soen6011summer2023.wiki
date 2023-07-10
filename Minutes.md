@@ -73,5 +73,47 @@ The team discussed the various requirements and came up a few user stories with 
 * Ask Professor or TA if we need any other specific roles for the team.
 
 **Next Meeting**\
-Next meeting will be held on July 10th at 9:00pm after class
+Next meeting will be held on July 10th at 2:30pm via Zoom
+
+
+***
+
+
+### MACS_Sprint1_Meeting3_10July2023
+Meeting held at 2pm via Zoom
+ 
+**Present:** \
+Ebubechukwu Alor\
+Mengqi Liu\
+Mayra Sofia Ruiz Rodriguez\
+Haoyue Zhang\
+Lei Zhou
+
+**Meeting type**\
+Discussion 
+
+**Goal**\
+Discuss questions regarding the project requirements and the GitHub document structure that we're going to ask the client (TA).
+
+**Agenda**
+* Gather all questions that arose after defining our user stories
+
+**Additions to the agenda**\
+Team discussed questions regarding the document structure in GitHub, deliverable dates, and other questions related to deliverables for Sprint 1.
+
+**Discussion**\
+The team had five main questions:
+
+1. How are different users going to track applications? Is it different between students, employers or admins?
+2. Should we keep the minutes documentation in the Wiki or should we add them in a repo folder?
+3. Do we need a tester role, or any other role to be added in our team?
+4. Should we record audio of our meetings?
+5. Double check the due date of Sprint 1 deliverables.
+
+**Next Steps**
+* Ask TA the mentioned questions. Record answers while on the meeting to avoid misunderstandings.
+
+**Next Meeting**\
+Next meeting will be held on July 10th at 2:30pm 
+
 
