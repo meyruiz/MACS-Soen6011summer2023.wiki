@@ -117,3 +117,45 @@ The team had five main questions:
 Next meeting will be held on July 10th at 2:30pm 
 
 
+
+***
+
+
+### MACS_Sprint1_Meeting4_10July2023
+Meeting held at 2:30pm via Zoom
+ 
+**Present:** \
+Ebubechukwu Alor\
+Sharon Chatragadda\
+Mengqi Liu\
+Mayra Sofia Ruiz Rodriguez\
+Haoyue Zhang\
+Lei Zhou\
+Mina Masoumi (TA)\ 
+
+**Meeting type**\
+Meeting with client (TA)
+
+**Goal**\
+Ask questions regarding the project requirements and the GitHub document structure.
+
+**Agenda**
+* Go through the questions defined in meeting 3 related to the project requirements and GitHub document structure.
+
+**Discussion**\
+The client clarified that:
+1. Students/candidates should be able to see the status of their own job application(s) and the expire date of all job applications. 
+2. The employer will be able to see how many students/candidates applied for that job.
+3. Admins can track all applications and all job offers. They can track job offers by employer and post a job for an employer.
+
+**Additions to the agenda**\
+We discussed the format of our user stories. We need to work on 4 main user stories. Our current documentation has a more detailed user story list.
+
+**Next Steps**
+* Discuss with team the changes we need to make to our documentation.
+* Update our user story list by grouping all our user stories in 4 main ones.
+
+**Next Meeting**\
+Next meeting will be held after the meeting with our TA.
+
+
