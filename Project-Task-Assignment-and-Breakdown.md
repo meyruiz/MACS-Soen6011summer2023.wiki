@@ -113,3 +113,13 @@ User story:
 Tasks:
 - Front-end (Lei Zhou, Mayra Sofia Ruiz Rodriguez): Design and implement the profile creation page.
 - Back-end (Sharon Chatragadda, Mengqi Liu, Ebubechukwu Alor, Haoyue Zhang): Implement profile creation API.
+
+#### 4. Notification System
+Sends real-time notifications to employers when students apply to their job offers and alerts students when they are selected for interviews or receive any updates regarding their applications.
+
+##### Front-end (Lei Zhou, Mayra Sofia Ruiz Rodriguez) Tasks:
+- Design and implement the notifications UI.
+
+##### Back-end (Sharon Chatragadda, Mengqi Liu, Ebubechukwu Alor, Haoyue Zhang) Tasks:
+- Implement notification creation and delivery mechanisms.
+- Implement APIs to retrieve notifications.
