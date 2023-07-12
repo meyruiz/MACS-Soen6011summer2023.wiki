@@ -1,3 +1,10 @@
+# Sprint 2 plan 
+### Open issues
+[here](https://github.com/meyruiz/MACS-Soen6011summer2023/milestone/2) is the full list of the open issues for the sprint2 
+
+### Main objective 
+Implementation of 2 core features that are defined below.
+
 # Future Sprints
 
 The following features and tasks will be addressed in future sprints:
@@ -77,11 +84,5 @@ Sends real-time notifications to employers when students apply to their job offe
 
 
 
-# Sprint 2 plan 
-### Open issues
-[here](https://github.com/meyruiz/MACS-Soen6011summer2023/milestone/2) is the full list of the open issues for the sprint2 
-
-### Main objective 
-Implementation of 2 core features.
 
 
