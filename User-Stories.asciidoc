@@ -1,5 +1,7 @@
 # User Stories
 
+https://github.com/meyruiz/MACS-Soen6011summer2023/labels/user%20story[4 main user stories ]
+
 ## User Registration and Authentication
 
 **User Story:** As a user (visitor, candidate, employer, or admin), I want to be able to register and authenticate myself on the platform so that I can access my account and utilize the platform's features.
