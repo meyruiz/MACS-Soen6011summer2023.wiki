@@ -191,3 +191,41 @@ Each team member got one open issue assigned in GitHub. We created a new page in
 
 **Next Meeting**\
 TBD
+
+
+***
+
+
+### MACS_Sprint2_Meeting1_14July2023
+Meeting held at 11am via Zoom
+ 
+**Present:** \
+Ebubechukwu Alor\
+Sharon Chatragadda\
+Mengqi Liu\
+Mayra Sofia Ruiz Rodriguez\
+Haoyue Zhang\
+Lei Zhou
+
+**Meeting type**\
+Discussion
+
+**Goal**\
+Distribute work for all team members for Sprint 2.
+
+**Agenda**\
+Discuss which core features to deliver for Sprint 2 and assign tasks for each team member.
+
+**Additions to the agenda**\
+There was some discussion regarding setting up frontend and backend environments, as well as database setup. We created these subtasks and assigned to the team.
+
+**Discussion**\
+Each team member got at least one subtask assigned on GitHub, which are related to the two core features we decided to deliver. 
+
+**Next Steps**
+* Each team member will work on their assigned tasks.
+* Backend team to discuss how to define the architecture of the project.
+
+**Next Meeting**\
+Next meeting will be held on July 15th at 2pm via Zoom.
+
