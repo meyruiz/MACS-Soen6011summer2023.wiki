@@ -1,5 +1,6 @@
 ### Authentication & Authorization
 **sign up**
+
 `POST http://localhost:8000/signup`
 
 Request:
@@ -14,6 +15,7 @@ Response:
 }
 
 **log in**
+
 `POST http://localhost:8000/login`
 
 Request:
@@ -28,6 +30,7 @@ Response:
 }
 
 **log out**
+
 `POST http://localhost:8000/logout`
 
 ### Jobs
