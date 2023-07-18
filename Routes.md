@@ -1,3 +1,35 @@
+### Authentication & Authorization
+**sign up**
+`POST http://localhost:8000/signup`
+
+Request:
+`{"email": "aaa555", "password": "bbb555", "role": "employer"}`
+
+Response:
+{
+  "email": "aaa555",
+  "id": "36983bd0515c4b43a07c2d069f1e842f",
+  "role": "employer",
+  "status": 200
+}
+
+**log in**
+`POST http://localhost:8000/login`
+
+Request:
+`{"email": "aaa555", "password": "bbb555"}`
+
+Response:
+{
+  "email": "aaa555",
+  "id": "36983bd0515c4b43a07c2d069f1e842f",
+  "role": "employer",
+  "status": 200
+}
+
+**log out**
+`POST http://localhost:8000/logout`
+
 ### Jobs
 **Post a new job**
 
