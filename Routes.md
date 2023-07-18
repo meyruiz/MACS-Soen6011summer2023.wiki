@@ -1,4 +1,4 @@
-### Jobs:
+### Jobs
 **Post a new job**
 
 `POST http://localhost:8000/employer/<employer_id>`
@@ -38,3 +38,6 @@ Request:
 
 `GET http://localhost:8000/employer/<employer_id>/jobs`
 
+**Get all jobs in the marketplace**
+
+`GET http://localhost:8000/jobs/all`
