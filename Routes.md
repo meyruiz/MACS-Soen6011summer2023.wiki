@@ -38,6 +38,3 @@ Request:
 
 `GET http://localhost:8000/employer/<employer_id>/jobs`
 
-
-* post a job 
-* update a job 
