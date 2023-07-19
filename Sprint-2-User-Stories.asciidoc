@@ -1,6 +1,7 @@
 ## Employer: Create post, Browse Candidates to offer interview opportunity
 
 **User Story:** As an employer, I can create a job posting so that I can attract qualified candidates and effectively communicate the job details and requirements. 
+
 **User Story:** As a employer, I can search for candidates who applied for one job
 
 **User Story:**  As an employer, I can select candidates that have already applied to an offer for an interview
