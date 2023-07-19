@@ -86,8 +86,33 @@ For the first sprint, the focus will be on beginning work on project documentati
 - Work on the README file (Assigned to: Haoyue Zhang, Sharon Chatragadda).
 
 ### sprint2
+## Employer: Create post, Browse Candidates to offer interview opportunity
+
+**User Story:** As an employer, I can create a job posting so that I can attract qualified candidates and effectively communicate the job details and requirements.  
+
+Fronte dFront-end:
+Back-end: Api creation(Haoyue Zhang)
+
+**User Story:** As a employer, I can search for candidates who applied for one job
+
+**User Story:**  As an employer, I can select candidates that have already applied to an offer for an interview
+
+## Student/Candidate: Creating profile, build resume, Search for available Jobs to apply to as a candidate
+
+**User Story.** As a student/candidate, I can see all available job postings and apply to the jobs I’m interested in
+
+**User story.** As an employer, I want to browse candidates and offer an interview opportunity to a candidate who has applied with the job description. user story
+
+**User story.** As a student/candidate, I can create my profile and upload my resume so employer can browse my information
+
+## Account Registration and login 
+As a user, I can register into the system, so that I can access the career platform to obtain the information that I need.
+
+As a user, I can login and logout so I can access my account anywhere.
+
 
 For the second sprint, the focus will be on setting up the environment and deliver 2 core features 
+
 
 #### Tasks:
 - Write documents documentation Improvements or additions to documentation (Assigned to: Everyone).
