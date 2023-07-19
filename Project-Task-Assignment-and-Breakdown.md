@@ -90,7 +90,7 @@ For the first sprint, the focus will be on beginning work on project documentati
 For the second sprint, the focus will be on setting up the environment and deliver 2 core features 
 
 
-## Employer: Create post, Browse Candidates to offer interview opportunity
+**Employer: Create post, Browse Candidates to offer interview opportunity****
 
 **User Story:** As an employer, I can create a job posting so that I can attract qualified candidates and effectively communicate the job details and requirements.  
 
@@ -106,7 +106,8 @@ Api (Mengqi Liu ).
 UI Creation:.
 API Creation(Haoyue Zhang).
 
-## Student/Candidate: Creating profile, build resume, Search for available Jobs to apply to as a candidate
+**Student/Candidate**.
+Creating profile, build resume, Search for available Jobs to apply to as a candidate
 
 
 **User story.** As a student/candidate, I can create my profile and upload my resume so employer can browse my information
@@ -121,7 +122,7 @@ API job posting:Haoyue Zhang.
 API APPLICATION:Ebubechukwu Alor.
 
 
-## Account Registration and login 
+**Account Registration and login **
 
 As a user, I can register into the system, so that I can access the career platform to obtain the information that I need.
 UI CREATION: 
