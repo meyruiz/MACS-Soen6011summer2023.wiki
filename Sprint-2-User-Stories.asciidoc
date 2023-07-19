@@ -1,17 +1,19 @@
-## Browse Candidates to offer interview opportunity
+## Employer: Create post, Browse Candidates to offer interview opportunity
 
-**User Story:** As an employer, I want to browse candidates and offer an interview opportunity to a candidate who has applied with the job description
+**User Story:** As an employer, I can create a job posting so that I can attract qualified candidates and effectively communicate the job details and requirements. 
+**User Story:** As a employer, I can search for candidates who applied for one job
 
-**Sub-stories:**
+**User Story:**  As an employer, I can select candidates that have already applied to an offer for an interview
 
-- As an employer, I can select candidates that have already applied to an offer for an interview
-- As a employer, I can search for candidates who applied for one job
-
-## Search for available Jobs to apply to as a candidate
+## Student/Candidate: Creating profile, build resume, Search for available Jobs to apply to as a candidate
 
 **User Story.** As a student/candidate, I can see all available job postings and apply to the jobs I’m interested in
 
-**Sub-stories:**
+**User story.** As an employer, I want to browse candidates and offer an interview opportunity to a candidate who has applied with the job description. user story
 
-- As a candidate, I can browse all job postings on the marketplace
-- As a candidate, I can apply to the job
+**User story.** As a student/candidate, I can create my profile and upload my resume so employer can browse my information
+
+## Account Registration and login 
+As a user, I can register into the system, so that I can access the career platform to obtain the information that I need.
+
+As a user, I can login and logout so I can access my account anywhere.
