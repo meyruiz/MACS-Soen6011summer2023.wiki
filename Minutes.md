@@ -229,3 +229,41 @@ Each team member got at least one subtask assigned on GitHub, which are related 
 **Next Meeting**\
 Next meeting will be held on July 15th at 2pm via Zoom.
 
+
+***
+
+
+### MACS_Sprint2_Meeting1_15July2023
+Meeting held at 2am via Zoom
+ 
+**Present:** \
+Ebubechukwu Alor\
+Mengqi Liu\
+Mayra Sofia Ruiz Rodriguez\
+Haoyue Zhang\
+
+**Meeting type**\
+Backend team Discussion
+
+**Goal**\
+Define the architecture of the project.
+
+**Agenda**\
+We discussed the desgin of architecture.
+
+**Discussion**\
+Each tean member shares ideas on the backend architecture, as well as database and backend enviroments. 
+Database: mongoDB docker
+-- auth
+-- employer
+-- candidate
+-- model
+
+
+**Next Steps**
+* Back end team to finish architecture then will move on to other assigned tasks 
+
+**Next Meeting**\
+Next meeting will be held on Monday 17th at 2pm via Zoom.
+
+
