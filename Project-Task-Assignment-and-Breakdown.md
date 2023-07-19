@@ -85,3 +85,19 @@ For the first sprint, the focus will be on beginning work on project documentati
 - Write Task Breakdown document (Assigned to: Mengqi Liu).
 - Work on the README file (Assigned to: Haoyue Zhang, Sharon Chatragadda).
 
+### sprint2
+
+For the second sprint, the focus will be on setting up the environment and deliver 2 core features 
+
+#### Tasks:
+- Write documents documentation Improvements or additions to documentation (Assigned to: Everyone).
+- Submit the report for Sprint 2(Assigned to: Lei Zhou).
+- Record meeting minutes documentation Improvements or additions to documentation (Assigned to: Everyone).
+- Track the work of sprint 2 on wiki documentation (Assigned to: Everyone).
+- Write the user stories and task assignment Wiki documents (Assigned to: Sharon Chatragadda).
+- Account creation and login (Assigned to: Mengqi Liu)
+- Student searching for jobs(Assigned to: Ebubechukwu Alor)
+- Student applying to jobs(Assigned to: Haoyue Zhang)
+- Creation of student profile(Assigned to: Mayra Sofia Ruiz Rodriguez)
+- Creation of available jobs(Assigned to: Lei Zhou)
+
