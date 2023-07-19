@@ -1,0 +1,17 @@
+## Browse Candidates to offer interview opportunity
+
+**User Story:** As an employer, I want to browse candidates and offer an interview opportunity to a candidate who has applied with the job description
+
+**Sub-stories:**
+
+- As an employer, I can select candidates that have already applied to an offer for an interview
+- As a employer, I can search for candidates who applied for one job
+
+## Search for available Jobs to apply to as a candidate
+
+**User Story.** As a student/candidate, I can see all available job postings and apply to the jobs I’m interested in
+
+**Sub-stories:**
+
+- As a candidate, I can browse all job postings on the marketplace
+- As a candidate, I can apply to the job
