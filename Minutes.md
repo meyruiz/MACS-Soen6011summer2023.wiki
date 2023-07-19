@@ -266,4 +266,37 @@ Database: mongoDB docker
 **Next Meeting**\
 Next meeting will be held on Monday 17th at 2pm via Zoom.
 
+### MACS_Sprint2_Meeting3_17July2023
+Meeting held at 11am via Zoom
+ 
+**Present:** \
+Ebubechukwu Alor\
+Mengqi Liu\
+Mayra Sofia Ruiz Rodriguez\
+Haoyue Zhang\
+Lei Zhou
+
+**Meeting type**\
+Discussion
+
+**Goal**\
+Discuss progress and further work for all team members in Sprint 2.
+
+**Agenda**\
+To focus on delivering 2 core features for the sprint.
+
+**Additions to the agenda**\
+Distribution of tasks as overlapping tasks seemed to occur.
+
+
+**Discussion**\
+We decided on what core features we would be working on and how to proceed as we were still working on basic functionalities.
+
+**Next Steps**
+* Each team member will work on their re-assigned tasks.
+* Focus emphasized on core features and the substories 
+
+**Next Meeting**\
+Next meeting will be held on July 19th at 2:30pm via Zoom.
+
 
