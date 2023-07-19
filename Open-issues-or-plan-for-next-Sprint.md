@@ -5,6 +5,13 @@
 ### Main objective 
 Implementation of 2 core features that are defined below.
 
+# Sprint 3 plan 
+### Open issues 
+[here](https://github.com/meyruiz/MACS-Soen6011summer2023/milestone/３) is the full list of the open issues for the sprint2 
+### Main objective 
+Implementation of 2 core features(ADMIN, TRACKING)
+
+
 # Future Sprints
 
 The following features and tasks will be addressed in future sprints:
