@@ -233,7 +233,7 @@ Next meeting will be held on July 15th at 2pm via Zoom.
 ***
 
 
-### MACS_Sprint2_Meeting1_15July2023
+### MACS_Sprint2_Meeting2_15July2023
 Meeting held at 2am via Zoom
  
 **Present:** \
