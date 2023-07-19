@@ -90,18 +90,19 @@ For the first sprint, the focus will be on beginning work on project documentati
 For the second sprint, the focus will be on setting up the environment and deliver 2 core features 
 
 
-**Employer: Create post, Browse Candidates to offer interview opportunity****
+**Employer: Create post, Browse Candidates to offer interview opportunity**
 
-**User Story:** As an employer, I can create a job posting so that I can attract qualified candidates and effectively communicate the job details and requirements.  
+User Story:As an employer, I can create a job posting so that I can attract qualified candidates and effectively communicate the job details and requirements.  
 
 UI creation: 
+
 API CREATION(Haoyue Zhang).
 
-**User Story:** As a employer, I can search for candidates who applied for one job
+User Story: As a employer, I can search for candidates who applied for one job
 UI Creation:
 Api (Mengqi Liu ).
 
-**User Story:**  As an employer, I can select candidates who have already applied to an offer for an interview
+User Story:  As an employer, I can select candidates who have already applied to an offer for an interview
 
 UI Creation:.
 API Creation(Haoyue Zhang).
@@ -110,12 +111,12 @@ API Creation(Haoyue Zhang).
 Creating profile, build resume, Search for available Jobs to apply to as a candidate
 
 
-**User story.** As a student/candidate, I can create my profile and upload my resume so employer can browse my information
+User story:As a student/candidate, I can create my profile and upload my resume so employer can browse my information
 Profile UI: 
 RESUME UI: Ebubechukwu Alor.
 PROFILE API: Ebubechukwu Alor.
 
-**User Story.** As a student/candidate, I can see all available job postings and apply to the jobs I’m interested in
+User Story: As a student/candidate, I can see all available job postings and apply to the jobs I’m interested in
 
 UI Creation:
 API job posting:Haoyue Zhang.
@@ -125,11 +126,13 @@ API APPLICATION:Ebubechukwu Alor.
 **Account Registration and login **
 
 As a user, I can register into the system, so that I can access the career platform to obtain the information that I need.
-UI CREATION: 
+
+UI CREATION:.
 REGISTRATION API: Mengqi Liu.
 
 As a user, I can login and logout so I can access my account anywhere.
-UI CREATION: .
+UI CREATION:.
+
 REGISTRATION API: Mengqi Liu.
 
 Integration with Travis CI: Sharon Chatragadda.
