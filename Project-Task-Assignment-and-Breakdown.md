@@ -122,7 +122,7 @@ User Story: As a student/candidate, I can see all available job postings and app
 - API APPLICATION:Ebubechukwu Alor.
 
 
-**Account Registration and login **
+**Account Registration and login**
 
 As a user, I can register into the system, so that I can access the career platform to obtain the information that I need.
 
@@ -133,8 +133,8 @@ As a user, I can login and logout so I can access my account anywhere.
 - UI CREATION:.
 - REGISTRATION API: Mengqi Liu.
 
-Integration with Travis CI: Sharon Chatragadda.
-
+**Other tasks**
+- Integration with Travis CI: Sharon Chatragadda.
 - Write documents documentation Improvements or additions to documentation (Assigned to: Everyone).
 - Submit the report for Sprint 2(Assigned to: Lei Zhou).
 - Record meeting minutes documentation Improvements or additions to documentation (Assigned to: Everyone).
