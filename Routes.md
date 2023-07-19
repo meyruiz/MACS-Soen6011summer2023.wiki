@@ -76,3 +76,11 @@ Request:
 **Get all jobs in the marketplace**
 
 `GET http://localhost:8000/jobs/all`
+
+**Change application status(By employer)**.
+`PUT http://localhost:8000/employer/application/<application_id>/update'.
+Request:
+{
+    "status": "interview"
+}
+Response(will return application id):
