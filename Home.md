@@ -6,5 +6,5 @@ Welcome to the MACS-Soen6011summer2023 wiki!
 * [Sprint 2 open issues and plan](https://github.com/meyruiz/MACS-Soen6011summer2023/wiki/Open-issues-or-plan-for-next-Sprint#sprint-2-plan)
 # Sprint2
 * [User Stories](https://github.com/meyruiz/MACS-Soen6011summer2023/wiki/Sprint-2-User-Stories)
-* [Task Breakdown](https://github.com/meyruiz/MACS-Soen6011summer2023/wiki/Project-Task-Assignment-and-Breakdown)
+* [Task Breakdown](https://github.com/meyruiz/MACS-Soen6011summer2023/wiki/Task-Breakdown)
 * [Sprint 3 open issues and plan](https://github.com/meyruiz/MACS-Soen6011summer2023/wiki/Open-issues-or-plan-for-next-Sprint#sprint-3-plan)
