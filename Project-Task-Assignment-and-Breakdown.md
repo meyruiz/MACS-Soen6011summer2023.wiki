@@ -85,7 +85,7 @@ For the first sprint, the focus will be on beginning work on project documentati
 - Write Task Breakdown document (Assigned to: Mengqi Liu).
 - Work on the README file (Assigned to: Haoyue Zhang, Sharon Chatragadda).
 
-### sprint2
+### Sprint2
 
 For the second sprint, the focus will be on setting up the environment and deliver 2 core features 
 
@@ -94,17 +94,17 @@ For the second sprint, the focus will be on setting up the environment and deliv
 
 User Story:As an employer, I can create a job posting so that I can attract qualified candidates and effectively communicate the job details and requirements.  
 
-- UI creation: 
+- UI creation:  Lei Zhou
 
 - API CREATION(Haoyue Zhang).
 
 User Story: As a employer, I can search for candidates who applied for one job
-- UI Creation:
+- UI Creation: Lei Zhou
 - Api (Mengqi Liu ).
 
 User Story:  As an employer, I can select candidates who have already applied to an offer for an interview
 
-- UI Creation:.
+- UI Creation:. Lei Zhou
 - API Creation(Haoyue Zhang).
 
 **Student/Candidate**.
@@ -112,12 +112,13 @@ Creating profile, build resume, Search for available Jobs to apply to as a candi
 
 
 User story:As a student/candidate, I can create my profile and upload my resume so employer can browse my information
-Profile UI: 
-- RESUME UI: Ebubechukwu Alor.
+- Profile UI: Mayra Ruiz.
+- RESUME UI: Mayra Ruiz.
+- RESUME API: Ebubechukwu Alor.
 - PROFILE API: Ebubechukwu Alor.
 
 User Story: As a student/candidate, I can see all available job postings and apply to the jobs I’m interested in
-- UI Creation:
+- UI Creation: Lei Zhou
 - API job posting:Haoyue Zhang.
 - API APPLICATION:Ebubechukwu Alor.
 
@@ -126,11 +127,11 @@ User Story: As a student/candidate, I can see all available job postings and app
 
 As a user, I can register into the system, so that I can access the career platform to obtain the information that I need.
 
-- UI CREATION:.
+- UI CREATION: Mayra Ruiz.
 - REGISTRATION API: Mengqi Liu.
 
 As a user, I can login and logout so I can access my account anywhere.
-- UI CREATION:.
+- UI CREATION: Lei Zhou.
 - REGISTRATION API: Mengqi Liu.
 
 **Other tasks**
