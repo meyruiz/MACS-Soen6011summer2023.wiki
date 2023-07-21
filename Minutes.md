@@ -336,3 +336,38 @@ We decided on what core features we would be working on and how to proceed as we
 
 **Next Meeting**\
 Next meeting will be held on July 19th at 2:30pm via Zoom.
+
+### MACS_Sprint2_Meeting4_21July2023
+Meeting held at 2:30pm via Zoom
+ 
+**Present:** \
+Ebubechukwu Alor\
+Sharon Chatragadda\
+Mengqi Liu\
+Mayra Sofia Ruiz Rodriguez\
+Haoyue Zhang\
+Lei Zhou
+
+**Meeting type**\
+Discussion
+
+**Goal**\
+Discuss about the user stories for Sprint 3 and assign tasks to every team member.
+
+**Agenda**\
+To focus on delivering the remaining core features.
+
+**Additions to the agenda**\
+Wrap up pending tasks if any from the previous sprint.
+
+
+**Discussion**\
+We decided on what core features we would be working on and how the tasks would be defined.
+User stories were given Story Points as per mututal agreement of weightage for each user story.
+
+**Next Steps**
+* Each team member will work on their assigned tasks.
+* Discuss technical details about implementations.
+
+**Next Meeting**\
+Next meeting will be held on July 24th at 11am via Zoom.
