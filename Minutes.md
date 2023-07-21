@@ -252,7 +252,7 @@ Define the architecture of the project.
 We discussed the desgin of architecture.
 
 **Discussion**\
-Each tean member shares ideas on the backend architecture, as well as database and backend enviroments. 
+Each team member shares ideas on the backend architecture, as well as database and backend enviroments. 
 Database: mongoDB docker
 -- auth
 -- employer
@@ -271,6 +271,7 @@ Meeting held at 11am via Zoom
  
 **Present:** \
 Ebubechukwu Alor\
+Sharon Chatragadda\
 Mengqi Liu\
 Mayra Sofia Ruiz Rodriguez\
 Haoyue Zhang\
@@ -309,6 +310,7 @@ Ebubechukwu Alor\
 Mengqi Liu\
 Mayra Sofia Ruiz Rodriguez\
 Haoyue Zhang\
+Sharon Chatragadda\
 Lei Zhou
 
 **Meeting type**\
