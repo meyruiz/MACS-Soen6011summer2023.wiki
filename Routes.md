@@ -128,3 +128,24 @@ Response(will return application id):
 `{`
     `"applicationID": "cd47a411caa943a29461ae831fb442c9"`
 `}`
+
+**Get applications for one job
+`GET http://localhost:8000/employer/applications/job/<job_id>`
+Response:
+
+{
+    "jobInformation": {
+        "_id": "e299b0c9814b4962bde7ad41873bdd10",
+        "companyName": "EMAPLE.INC",
+        "creation_date": "Fri, 28 Jul 2023 15:09:44 GMT",
+        "employerId": "325aa3e0015e4b2c92f4910dfbe05634",
+        "jobDescription": "THIS IS A JOB SESCRIPTION",
+        "jobTitle": "JAVA FdddULL STACK"
+    },
+    "numberOfApplications": 3
+}
+
+**Get applications for one employer
+'GTE http://localhost:8000/employer/325aa3e0015e4b2c92f4910dfbe05634/'
+Response:
+![image](https://github.com/meyruiz/MACS-Soen6011summer2023/assets/37736687/fa066eae-b1ab-42e6-b2e6-fe2772222308)
