@@ -145,7 +145,10 @@ Response:
     "numberOfApplications": 3
 }
 
-**Get applications for one employer
+** Get applications for one employer
+
 'GTE http://localhost:8000/employer/325aa3e0015e4b2c92f4910dfbe05634/'
+
 Response:
+
 ![image](https://github.com/meyruiz/MACS-Soen6011summer2023/assets/37736687/fa066eae-b1ab-42e6-b2e6-fe2772222308)
