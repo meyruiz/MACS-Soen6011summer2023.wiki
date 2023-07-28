@@ -88,7 +88,7 @@ Example:
 Response:
 ![image](https://github.com/meyruiz/MACS-Soen6011summer2023/assets/37736687/cf3df275-d945-4a3a-8c05-88592c489853)
 
-** Change application status(By employer)
+**Change application status(By employer)**
 
 `PUT http://localhost:8000/employer/application/<application_id>/update`
 Request:
@@ -103,7 +103,7 @@ Response(will return application id):
     `"applicationID": "cd47a411caa943a29461ae831fb442c9"`
 `}`
 
-** Get applications for one job
+**Get applications for one job**
 
 `GET http://localhost:8000/employer/applications/job/<job_id>`
 
@@ -112,7 +112,7 @@ Response:
 ![image](https://github.com/meyruiz/MACS-Soen6011summer2023/assets/37736687/4cdfd509-910d-44ca-88b6-8f66f7d21c26)
 
 
-** Get applications for one employer
+**Get applications for one employer**
 
 'GTE http://localhost:8000/employer/325aa3e0015e4b2c92f4910dfbe05634/'
 
