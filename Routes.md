@@ -90,7 +90,7 @@ Response:
 
 **Change application status(By employer)**
 
-`PUT http://localhost:8000/employer/application/<application_id>/update'.
+`PUT http://localhost:8000/employer/application/<application_id>/update`
 Request:
 
 `{`
