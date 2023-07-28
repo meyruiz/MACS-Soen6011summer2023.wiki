@@ -77,10 +77,54 @@ Request:
 
 `GET http://localhost:8000/jobs/all`
 
-**Change application status(By employer)**.
+**Query jobs**
+
+'GET http://localhost:8000/jobs/all?<query_param>=<query_value>'
+
+Example:
+
+'GET http://localhost:8000/jobs/all?companyName=google&skillSets=skill1&skillSets=skill2'
+
+Response:
+`[`
+    `{`
+        `"_id": "7ee69b8006a74fbd996c756958dd2f4d",`
+        `"companyName": "google",`
+        `"creation_date": "Fri, 28 Jul 2023 17:58:13 GMT",`
+        `"employerId": "325aa3e0015e4b2c92f4910dfbe05634",`
+        `"jobDescription": "dsdsd",`
+        `"jobTitle": "testtitdddle",`
+        `"skillSets": [`
+            `"skill1",`
+            `"skill2"`
+        `]`
+    `},`
+    `{`
+        `"_id": "6ee61c9bc3a44d83a35fb192e761f33b",`
+        `"companyName": "google",`
+        `"creation_date": "Fri, 28 Jul 2023 19:00:23 GMT",`
+        `"employerId": "325aa3e0015e4b2c92f4910dfbe05634",`
+        `"jobDescription": "THIS IS A JOB SESCRIPTION",`
+        `"jobTitle": "JAVA FdddULL STACK",`
+        `"skillSets": [`
+            `"skill1",`
+            `"linux",`
+            `"skill2"`
+        `]`
+    `}`
+`]`
+
+**Change application status(By employer)**
+
 `PUT http://localhost:8000/employer/application/<application_id>/update'.
 Request:
-{
-    "status": "interview"
-}
+
+`{`
+    `"status": "interview"`
+`}`
+
 Response(will return application id):
+
+`{`
+    `"applicationID": "cd47a411caa943a29461ae831fb442c9"`
+`}`
