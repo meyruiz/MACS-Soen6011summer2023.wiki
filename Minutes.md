@@ -373,4 +373,78 @@ User stories were given Story Points as per mututal agreement of weightage for e
 * Discuss technical details about implementations.
 
 **Next Meeting**\
-Next meeting will be held on July 24th at 11am via Zoom.
+Next meeting will be held on July 29th at 10am via Zoom.
+
+***
+
+### MACS_Sprint3_Meeting2_29July2023
+Meeting held at 10am via Zoom
+ 
+**Present:** \
+Ebubechukwu Alor\
+Sharon Chatragadda\
+Mengqi Liu\
+Mayra Sofia Ruiz Rodriguez\
+Haoyue Zhang\
+Lei Zhou
+
+**Meeting type**\
+Discussion
+
+**Goal**\
+Discuss about progress and begin testing phase.
+
+**Agenda**\
+To focus on wrapping up final features and proceed with unit testing.
+
+**Additions to the agenda**\
+Implement extra functionality as discussed.
+
+
+**Discussion**\
+We discussed about any issues that needed to be worked on before closing this sprint and beginning the testing phase.
+
+**Next Step**
+* Each team member will work on their assigned tasks and begin testing
+
+
+**Next Meeting**\
+Next meeting will be held on July 31st at 2pm via Zoom.
+
+***
+
+### MACS_Sprint3_Meeting3_31July2023
+Meeting held at 2pm via Zoom
+ 
+**Present:** \
+Ebubechukwu Alor\
+Sharon Chatragadda\
+Mengqi Liu\
+Mayra Sofia Ruiz Rodriguez\
+Haoyue Zhang\
+Lei Zhou
+
+**Meeting type**\
+Discussion
+
+**Goal**\
+Discuss about testing phase.
+
+**Agenda**\
+To focus on unit testing API's in the project.
+
+**Additions to the agenda**\
+Test extra functionality as discussed.
+
+
+**Discussion**\
+We discussed about finishing the testing phase and wrapping up the sprint 3.
+
+**Next Step**
+* Each team member will work on finishing testing
+* Test extra feature as well
+
+
+**Next Meeting**\
+Next meeting will be held on August 1st at 2pm via Zoom.
+
