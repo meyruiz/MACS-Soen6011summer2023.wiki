@@ -144,3 +144,38 @@ User Story: As a user, I want to login and logout so I can access my account any
 - Everyone: Record meeting minutes.
 - Everyone: Track Sprint 2 work on the wiki.
 - Sharon Chatragadda: Write user stories and task assignments for the wiki.
+
+### Sprint 3
+In the third sprint, our focus will be on delivering last 2 core features and progress towards testing : Admin management and Tracking by employers and candidates
+**Admin: Manage postings of employer and candidate profile information**
+
+User Story: As an admin, I can create all types of accounts so that I can take care of this web application.
+- UI creation: Mayra Ruiz
+- API creation: Haoyue Zhang
+
+User Story: As an admin, I can modify, browse candidates profile , track candidate job applications so that I can monitor the progress of each application.
+- UI creation: Lei Zhou
+- API creation: Mengqi Liu
+
+User Story: As an admin, I can modify postings so that I can ensure accurate and up-to-date information is presented to potential candidates and employers
+- UI creation: Lei Zhou
+- API creation: Mengqi Liu
+
+**Employer: Track progress of my posted applications and based on status offer interviews**
+
+User Story: As an employer, I can see all applications of my posted jobs so I could track the progress
+- UI creation: Lei Zhou
+- API creation: Haoyue Zhang
+
+User Story: As an employer, I would like to offer an interview/reject/accept for candidates so candidates can see the status changed
+
+**Student/Candidate: Track application to view its status**
+
+User Story: As a student/candidate, I can track an application that I applied for before so that I can check the status of the application. 
+- UI creation: Lei Zhou
+- API creation: Ebubechukwu Alor,Sharon Chatragadda
+
+**Other Tasks**
+- Everyone - Testing the front end and backend
+- Lei Zhou: Submit the report for Sprint 3.
+- Sharon Chatragadda: Documentation for Sprint 3
