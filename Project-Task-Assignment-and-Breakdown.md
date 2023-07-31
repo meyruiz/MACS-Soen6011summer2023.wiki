@@ -145,6 +145,8 @@ User Story: As a user, I want to login and logout so I can access my account any
 - Everyone: Track Sprint 2 work on the wiki.
 - Sharon Chatragadda: Write user stories and task assignments for the wiki.
 
+---
+
 ### Sprint 3
 In the third sprint, our focus will be on delivering last 2 core features and progress towards testing : Admin management and Tracking by employers and candidates
 **Admin: Manage postings of employer and candidate profile information**
