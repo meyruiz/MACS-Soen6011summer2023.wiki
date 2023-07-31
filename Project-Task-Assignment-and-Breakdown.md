@@ -148,7 +148,8 @@ User Story: As a user, I want to login and logout so I can access my account any
 ---
 
 ### Sprint 3
-In the third sprint, our focus will be on delivering last 2 core features and progress towards testing : Admin management and Tracking by employers and candidates
+In the third sprint, our focus will be on delivering last 2 core features and progress towards testing : Admin management and Tracking by employers and candidates.
+
 **Admin: Manage postings of employer and candidate profile information**
 
 User Story: As an admin, I can create all types of accounts so that I can take care of this web application.
@@ -168,8 +169,6 @@ User Story: As an admin, I can modify postings so that I can ensure accurate and
 User Story: As an employer, I can see all applications of my posted jobs so I could track the progress
 - UI creation: Lei Zhou
 - API creation: Haoyue Zhang
-
-User Story: As an employer, I would like to offer an interview/reject/accept for candidates so candidates can see the status changed
 
 **Student/Candidate: Track application to view its status**
 
