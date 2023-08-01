@@ -7,10 +7,15 @@ Implementation of 2 core features that are defined below.
 
 # Sprint 3 plan 
 ### Open issues 
-[here](https://github.com/meyruiz/MACS-Soen6011summer2023/milestone/3) is the full list of the open issues for the sprint2 
+[here](https://github.com/meyruiz/MACS-Soen6011summer2023/milestone/3) is the full list of the open issues for the sprint3
 ### Main objective 
 Implementation of 2 core features(ADMIN, TRACKING)
 
+# Sprint 4 plan 
+### Open issues 
+[here](https://github.com/meyruiz/MACS-Soen6011summer2023/milestone/4) is the full list of the open issues for the sprint4
+### Main objective 
+Text 
 
 # Future Sprints
 
