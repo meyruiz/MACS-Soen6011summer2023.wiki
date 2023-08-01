@@ -2,6 +2,8 @@ Welcome to the MACS-Soen6011summer2023 wiki!
 
 [API Routes](https://github.com/meyruiz/MACS-Soen6011summer2023/wiki/Routes)
 
+[User Acceptance tests ](https://github.com/meyruiz/MACS-Soen6011summer2023/issues?q=is%3Aopen+is%3Aissue+label%3A%22User+Acceptance+Testing%22)
+
 # Sprint1  
 * [User Stories](https://github.com/meyruiz/MACS-Soen6011summer2023/wiki/User-Stories#user-stories)
 * [Task Breakdown](https://github.com/meyruiz/MACS-Soen6011summer2023/wiki/Project-Task-Assignment-and-Breakdown)
