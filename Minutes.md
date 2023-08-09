@@ -448,3 +448,73 @@ We discussed about finishing the testing phase and wrapping up the sprint 3.
 **Next Meeting**\
 Next meeting will be held on August 1st at 2pm via Zoom.
 
+
+***
+
+### MACS_Sprint4_Meeting1_3August2023
+Meeting held at 3pm via Zoom
+ 
+**Present:** \
+Ebubechukwu Alor\
+Mengqi Liu\
+Mayra Sofia Ruiz Rodriguez\
+Haoyue Zhang\
+Lei Zhou
+
+**Meeting type**\
+Discussion
+
+**Goal**\
+Discuss about our deliverables for Sprint 4
+
+**Agenda**\
+Assign work to each teammate based on the requirements for sprint 4.
+
+**Additions to the agenda**\
+Discussion about some known bugs and what might be the root cause.
+
+**Discussion**\
+We discussed about UAT testing, who would take certain tasks for this sprint and we decided that frontend team will work on testing the application to find and minimize bugs for the final sprint.
+
+**Next Step**
+* Frontend team to work on testing the application
+* Frontend team will notify backend team if any errors related to apis arise
+* Backend team to provide fix to these potential new errors
+* Backend team will work on UAT and unit tests
+
+
+**Next Meeting**\
+Next meeting will be held on August 8th at 2:30pm via Zoom.
+
+
+***
+
+### MACS_Sprint4_Meeting2_8August2023
+Meeting held at 3pm via Zoom
+ 
+**Present:** \
+Ebubechukwu Alor\
+Mengqi Liu\
+Mayra Sofia Ruiz Rodriguez\
+Haoyue Zhang\
+Lei Zhou
+
+**Meeting type**\
+Discussion
+
+**Goal**\
+Discuss about our deliverables for Sprint 4
+
+**Agenda**\
+Discuss pending work and unit tests.
+
+**Additions to the agenda**\
+Discuss the powerpoint presentation for sprint 4. No confirmation yet from TA if we need a presentation but since our time is short we will start working on it.
+
+**Discussion**\
+We discussed pending unit tests, every team member gave updates on their work. No potential new bugs have been found.
+
+**Next Step**
+* Frontend team to work on small pending UI bugs
+* Backend team to finish unit tests
+
