@@ -189,9 +189,9 @@ In this Sprint we are focusing on User Acceptance Testing and fixing bugs found 
 Everyone - Testing various API's in frontend and backend
 
 **Write Unit Tests**
-Mengqi Liu
-Haoyue Zhang
-Ebubechukwu Alor
+Mengqi Liu,
+Haoyue Zhang,
+Ebubechukwu Alor,
 
 **Write UAT Tests**
 Mengqi Liu
