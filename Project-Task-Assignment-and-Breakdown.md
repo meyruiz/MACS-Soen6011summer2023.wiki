@@ -197,6 +197,7 @@ Ebubechukwu Alor
 Mengqi Liu
 Mayra Ruiz
 Haoyue Zhang
+Sharon Chatragadda
 
 **Bug fix**
 Mayra Ruiz
@@ -204,3 +205,7 @@ Mengqi Liu
 
 **Additional Feature Accessment** 
 Lei Zhou
+
+**Documentation**
+Sharon Chatragadda
+Mengqi Liu
