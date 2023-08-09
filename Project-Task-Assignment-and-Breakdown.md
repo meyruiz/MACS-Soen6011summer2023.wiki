@@ -180,3 +180,10 @@ User Story: As a student/candidate, I can track an application that I applied fo
 - Everyone - Testing the front end and backend
 - Lei Zhou: Submit the report for Sprint 3.
 - Sharon Chatragadda: Documentation for Sprint 3
+
+---
+### Sprint 4
+In this Sprint we are focusing on User Acceptance Testing and fixing bugs found
+
+*User Acceptance Testing*
+Everyone - Testing various API's in frontend and backend
