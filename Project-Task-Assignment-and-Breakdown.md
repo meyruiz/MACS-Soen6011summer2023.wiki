@@ -183,7 +183,7 @@ User Story: As a student/candidate, I can track an application that I applied fo
 
 ---
 ### Sprint 4
-In this Sprint we are focusing on User Acceptance Testing and fixing bugs found
+In this Sprint we are focusing on User Acceptance Testing and fixing bugs found to wrap up the project.
 
-*User Acceptance Testing*
+**User Acceptance Testing**
 Everyone - Testing various API's in frontend and backend
