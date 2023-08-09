@@ -189,23 +189,23 @@ In this Sprint we are focusing on User Acceptance Testing and fixing bugs found 
 Everyone - Testing various API's in frontend and backend
 
 **Write Unit Tests**
-Mengqi Liu,
+- Mengqi Liu,
 Haoyue Zhang,
-Ebubechukwu Alor,
+Ebubechukwu Alor
 
 **Write UAT Tests**
-Mengqi Liu
-Mayra Ruiz
-Haoyue Zhang
+- Mengqi Liu,
+Mayra Ruiz,
+Haoyue Zhang,
 Sharon Chatragadda
 
 **Bug fix**
-Mayra Ruiz
+- Mayra Ruiz,
 Mengqi Liu
 
 **Additional Feature Accessment** 
-Lei Zhou
+- Lei Zhou
 
 **Documentation**
-Sharon Chatragadda
+- Sharon Chatragadda,
 Mengqi Liu
