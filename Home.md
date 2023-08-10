@@ -2,7 +2,7 @@ Welcome to the MACS-Soen6011summer2023 wiki!
 
 [API Routes](https://github.com/meyruiz/MACS-Soen6011summer2023/wiki/Routes)
 
-
+[Meeting Minutes](https://github.com/meyruiz/MACS-Soen6011summer2023/wiki/Minutes)
 
 # Sprint1  
 * [User Stories](https://github.com/meyruiz/MACS-Soen6011summer2023/wiki/User-Stories#user-stories)
