@@ -18,7 +18,7 @@ Welcome to the MACS-Soen6011summer2023 wiki!
 * [User Stories](https://github.com/meyruiz/MACS-Soen6011summer2023/wiki/Sprint-3-User-Stories)
 * [Task Breakdown](https://github.com/meyruiz/MACS-Soen6011summer2023/wiki/Project-Task-Assignment-and-Breakdown#sprint-3)
 * [Sprint 4 open issues and plan](https://github.com/meyruiz/MACS-Soen6011summer2023/wiki/Open-issues-or-plan-for-next-Sprint#sprint-4-plan)
-* [User Acceptance tests ](https://github.com/meyruiz/MACS-Soen6011summer2023/issues?q=is%3Aopen+is%3Aissue+label%3A%22User+Acceptance+Testing%22)
+* [User Acceptance tests ](https://github.com/meyruiz/MACS-Soen6011summer2023/issues?q=is%3Aissue+is%3Aclosed+label%3A%22User+Acceptance+Testing%22)
 * [demo video]employer
 https://github.com/meyruiz/MACS-Soen6011summer2023/assets/64410808/3442a699-0217-46c4-a54a-18da62aadfad
 * [demo video]admin can manage job posting
@@ -26,6 +26,6 @@ https://github.com/meyruiz/MACS-Soen6011summer2023/assets/64410808/a4ed9ae6-1d17
 * [demo video] admin can manage candidates and employers. track candidate's applications
 https://github.com/meyruiz/MACS-Soen6011summer2023/assets/8901439/649cc39d-8fe8-4e89-be0e-314bea330f8e
 # Sprint4
-* [User Acceptance Testing](https://github.com/meyruiz/MACS-Soen6011summer2023/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+4%22)
+* [User Acceptance Testing](https://github.com/meyruiz/MACS-Soen6011summer2023/issuesq=is%3Aissue+is%3Aclosed+label%3A%22User+Acceptance+Testing%22)
 * [Task Breakdown](https://github.com/meyruiz/MACS-Soen6011summer2023/wiki/Project-Task-Assignment-and-Breakdown#sprint-4)
 * [Additional features accessment](https://github.com/meyruiz/MACS-Soen6011summer2023/wiki/Additional-Features)
