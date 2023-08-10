@@ -26,3 +26,4 @@ https://github.com/meyruiz/MACS-Soen6011summer2023/assets/8901439/649cc39d-8fe8-
 # Sprint4
 * [User Acceptance Testing](https://github.com/meyruiz/MACS-Soen6011summer2023/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+4%22)
 * [Task Breakdown](https://github.com/meyruiz/MACS-Soen6011summer2023/wiki/Project-Task-Assignment-and-Breakdown#sprint-4)
+[Additional features accessment](https://github.com/meyruiz/MACS-Soen6011summer2023/wiki/Additional-Features)
