@@ -4,6 +4,8 @@ Welcome to the MACS-Soen6011summer2023 wiki!
 
 [Meeting Minutes](https://github.com/meyruiz/MACS-Soen6011summer2023/wiki/Minutes)
 
+[Demo Videos](https://github.com/meyruiz/MACS-Soen6011summer2023/wiki/Demo-Video)
+
 # Sprint1  
 * [User Stories](https://github.com/meyruiz/MACS-Soen6011summer2023/wiki/User-Stories#user-stories)
 * [Task Breakdown](https://github.com/meyruiz/MACS-Soen6011summer2023/wiki/Project-Task-Assignment-and-Breakdown)
