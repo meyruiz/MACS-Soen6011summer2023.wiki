@@ -29,3 +29,5 @@ https://github.com/meyruiz/MACS-Soen6011summer2023/assets/8901439/649cc39d-8fe8-
 * [User Acceptance Testing ](https://github.com/meyruiz/MACS-Soen6011summer2023/issues?q=is%3Aissue+is%3Aclosed+label%3A%22User+Acceptance+Testing%22)
 
 * [Additional features accessment](https://github.com/meyruiz/MACS-Soen6011summer2023/wiki/Additional-Features)
+
+* [Task Breakdown](https://github.com/meyruiz/MACS-Soen6011summer2023/wiki/Project-Task-Assignment-and-Breakdown#sprint-4)
